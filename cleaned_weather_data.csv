@@ -1,0 +1,11 @@
+City,Temperature,Humidity,Condition,Wind_Speed,Date_Time
+Lagos,26.68,82,overcast clouds,3.21,2026-07-19 11:50:01
+Accra,25.71,74,broken clouds,4.32,2026-07-19 11:59:24
+Kigali,29.16,29,few clouds,1.21,2026-07-19 11:54:50
+Johannesburg,19.02,24,few clouds,4.42,2026-07-19 11:55:34
+Nairobi,24.95,40,few clouds,3.02,2026-07-19 11:49:45
+Cairo,36.9,20,clear sky,1.03,2026-07-19 11:54:12
+Casablanca,25.18,69,broken clouds,2.24,2026-07-19 11:55:31
+Port Louis,25.23,66,broken clouds,1.28,2026-07-19 11:59:35
+Gaborone,25.97,11,clear sky,2.59,2026-07-19 11:55:13
+Tunisia,44.02,9,few clouds,4.02,2026-07-19 11:58:44
